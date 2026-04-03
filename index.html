@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!----Navbar-->
+
+    <nav class="navbar navbar-expand-sm navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand text-uppercase" href="#">Aurora Tours</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#packages">Packages</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#faq">FAQ</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <!---Carrousel-->
+
+      <section
+        id="hero-carousel"
+        class="carousel slide"
+        data-bs-ride="carousel"
+      >
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#hero-carousel"
+            data-bs-slide-to="0"
+            class="active"
+            aria-current="true"
+            aria-label="Slide 1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#hero-carousel"
+            data-bs-slide-to="1"
+            aria-label="Slide 2"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#hero-carousel"
+            data-bs-slide-to="2"
+            aria-label="Slide 3"
+          ></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active c-item">
+            <img
+              src="https://images.unsplash.com/photo-1749746812881-c04e21eb1728?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              class="d-block w-100 c-image"
+              alt="..."
+            />
+            <!--  Carousel caption -->
+            <div class="carousel-caption top-0 mt-4 d-none d-md-block">
+              <p class="fs-3 mt-5 text-uppercase">Discover the hidden world</p>
+              <h1 class="display-1 fw-bolder text-capitalize">
+                The Aurora Tours
+              </h1>
+              <button
+                class="btn btn-primary px-4 py-2 fs-5 mt-5"
+                data-bs-toggle="modal"
+                data-bs-target="#booking-modal"
+              >
+                Explore Now
+              </button>
+            </div>
+          </div>
+
+          <div class="carousel-item c-item">
+            <img
+              src="https://images.unsplash.com/photo-1746310833406-1216bee76a09?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              class="d-block w-100 c-image"
+              alt="..."
+            />
+            <!--  Carousel caption -->
+            <div class="carousel-caption top-0 mt-4 d-none d-md-block">
+              <p class="fs-3 mt-5 text-uppercase">The season has arrived</p>
+              <h1 class="display-1 fw-bolder text-capitalize">
+                3 Available Tours
+              </h1>
+              <button
+                class="btn btn-primary px-4 py-2 fs-5 mt-5"
+                data-bs-toggle="modal"
+                data-bs-target="#booking-modal"
+              >
+                Explore Now
+              </button>
+            </div>
+          </div>
+
+          <div class="carousel-item c-item">
+            <img
+              src="https://plus.unsplash.com/premium_photo-1749565353304-db4858016f43?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              class="d-block w-100 c-image"
+              alt="..."
+            />
+            <!--  Carousel caption -->
+            <div class="carousel-caption top-0 mt-4 d-none d-md-block">
+              <p class="fs-3 mt-5 text-uppercase">Destination Activities</p>
+              <h1 class="display-1 fw-bolder text-capitalize">
+                Go Glacier Hiking
+              </h1>
+              <button
+                class="btn btn-primary px-4 py-2 fs-5 mt-5"
+                data-bs-toggle="modal"
+                data-bs-target="#booking-modal"
+              >
+                Explore Now
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#hero-carousel"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#hero-carousel"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </section>
+
+      <!----Modal-->
+
+      <section class="modal fade" tabindex="-1" id="booking-modal">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title">Book a tour</h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <!---Form-->
+              <form action="#">
+                <div class="row">
+                  <div class="col-6"></div>
+                  <div class="col-6"></div>
+                </div>
+
+                <div class="form-floating">
+                  <input id="email1" type="email" class="form-control mb-3" />
+                  <label for="email1" class="form-label">Email address</label>
+
+                  <div class="col-sm-6">
+                    <div class="form-floating">
+                      <select class="form-select" id="select1">
+                        <option value="">Tromso, Norway - $899</option>
+                        <option value="">Reykjav, Norway - $899</option>
+                        <option value="">Yukon, Canada - $899</option>
+                      </select>
+                      <label for="select1">Pick a tour</label>
+                    </div>
+                  </div>
+                </div>
+              </form>
+
+              <p>Have fun exploring the great outdoors</p>
+            </div>
+            <div class="modal-footer">
+              <button
+                type="button"
+                class="btn btn-secondary"
+                data-bs-dismiss="modal"
+              >
+                Close
+              </button>
+              <button type="button" class="btn btn-primary">Checkout</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!----Overview-->
+
+      <section class="overview">
+        <div class="container h-100 d-flex align-items-center">
+          <div class="row w-100 text-center f-4">
+            <div class="col-xl">
+              <i class="bi bi-airplane-fill me-2"></i>
+              3 Amazing Destinations
+            </div>
+
+            <div class="col-xl">
+              <i class="bi bi-wallet-fill me-2"></i>
+              Only pay 5% up front
+            </div>
+
+            <div class="col-xl">
+              <i class="bi bi-person-fill me-2"></i>
+              1000's of customers
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!---Packages-->
+
+      <section id="packages" class="pt-5">
+        <h2 class="text-center my-5">Packages</h2>
+
+        <div class="container">
+          <div class="row">
+            <!---First card-->
+            <div class="col-lg">
+              <div class="card">
+                <img
+                  src="https://images.unsplash.com/photo-1586902197503-e71026292412?q=80&w=2072&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                  class="card-img-top"
+                  alt="..."
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Card title</h5>
+                  <p class="card-text">
+                    Some quick example text to build on the card title and make
+                    up the bulk of the card’s content.
+                  </p>
+                  <a href="#" class="btn btn-primary">Go somewhere</a>
+                </div>
+              </div>
+            </div>
+
+            <!---Second card-->
+            <div class="col-lg">
+              <div class="card">
+                <img
+                  src="https://images.unsplash.com/photo-1541417904950-b855846fe074?q=80&w=2041&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                  class="card-img-top"
+                  alt="..."
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Card title</h5>
+                  <p class="card-text">
+                    Some quick example text to build on the card title and make
+                    up the bulk of the card’s content.
+                  </p>
+                  <a href="#" class="btn btn-primary">Go somewhere</a>
+                </div>
+              </div>
+            </div>
+
+            <!---Third card-->
+            <div class="col-lg">
+              <div class="card">
+                <img
+                  src="https://images.unsplash.com/photo-1499561385668-5ebdb06a79bc?q=80&w=2069&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                  class="card-img-top"
+                  alt="..."
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Card title</h5>
+                  <p class="card-text">
+                    Some quick example text to build on the card title and make
+                    up the bulk of the card’s content.
+                  </p>
+                  <a href="#" class="btn btn-primary">Go somewhere</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!----FAQ-->
+      <section id="faq" class="py-md-5">
+        <h2 class="my-5 text-center">FAQ</h2>
+        <div>
+          <div class="accordion w-75 mx-auto" id="accordionExample">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseOne"
+                  aria-expanded="true"
+                  aria-controls="collapseOne"
+                >
+                  How long are the trips?
+                </button>
+              </h2>
+              <div
+                id="collapseOne"
+                class="accordion-collapse collapse show"
+                data-bs-parent="#accordionExample"
+              >
+                <div class="accordion-body">
+                  <strong
+                    >Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea
+                    ducimus illum placeat quasi repellendus rerum, voluptates
+                    dicta incidunt minima dolorem eligendi! Et eaque non quam
+                    commodi consequatur consequuntur doloremque
+                    voluptates.</strong
+                  >
+                  It is shown by default, until the collapse plugin adds the
+                  appropriate classes that we use to style each element. These
+                  classes control the overall appearance, as well as the showing
+                  and hiding via CSS transitions. You can modify any of this
+                  with custom CSS or overriding our default variables. It’s also
+                  worth noting that just about any HTML can go within the
+                  <code>.accordion-body</code>, though the transition does limit
+                  overflow.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseTwo"
+                  aria-expanded="false"
+                  aria-controls="collapseTwo"
+                >
+                  Can I cancel the trip?
+                </button>
+              </h2>
+              <div
+                id="collapseTwo"
+                class="accordion-collapse collapse"
+                data-bs-parent="#accordionExample"
+              >
+                <div class="accordion-body">
+                  <strong
+                    >Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                    Unde est, consequatur aliquam inventore explicabo ipsam
+                    pariatur cum deleniti eius corrupti ipsum quis vero alias
+                    aperiam nam corporis, numquam amet beatae.</strong
+                  >
+                  It is hidden by default, until the collapse plugin adds the
+                  appropriate classes that we use to style each element. These
+                  classes control the overall appearance, as well as the showing
+                  and hiding via CSS transitions. You can modify any of this
+                  with custom CSS or overriding our default variables. It’s also
+                  worth noting that just about any HTML can go within the
+                  <code>.accordion-body</code>, though the transition does limit
+                  overflow.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseThree"
+                  aria-expanded="false"
+                  aria-controls="collapseThree"
+                >
+                  Is the flight included?
+                </button>
+              </h2>
+              <div
+                id="collapseThree"
+                class="accordion-collapse collapse"
+                data-bs-parent="#accordionExample"
+              >
+                <div class="accordion-body">
+                  <strong
+                    >Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Libero explicabo deserunt nulla enim at reiciendis unde
+                    velit dolorum vitae cumque est, facere, quam sed vero, earum
+                    culpa hic. Tempora, officiis!</strong
+                  >
+                  It is hidden by default, until the collapse plugin adds the
+                  appropriate classes that we use to style each element. These
+                  classes control the overall appearance, as well as the showing
+                  and hiding via CSS transitions. You can modify any of this
+                  with custom CSS or overriding our default variables. It’s also
+                  worth noting that just about any HTML can go within the
+                  <code>.accordion-body</code>, though the transition does limit
+                  overflow.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+
+<!---Footer-->
+<footer class="bg-dark py-5 mt-5">
+    <div class="container text-light text-center">
+        <p class="display-5 mb-3">Aurora Tours</p>
+<small class="text-white-50">&copy; Copyright by ByteGrad. All rights reserved</small>
+
+    </div>
+</footer>
+
+
+
+
+
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
+
+
+
+
